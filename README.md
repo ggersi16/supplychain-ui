@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Blockchain Supply Chain
 
 ## Project info
 
